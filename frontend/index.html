@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bro AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="state-idle">
+
+<div class="app">
+  <div class="topbar">
+    <div class="wordmark"><span class="dot"></span>BRO</div>
+    <div class="status-pill" id="statusPill"><span class="ind"></span><span id="statusText">Idle</span></div>
+  </div>
+
+  <div class="orb-stage">
+    <div class="ring r1"></div>
+    <div class="ring r2"></div>
+    <svg class="core" viewBox="0 0 160 160">
+      <circle class="core-bg" cx="80" cy="80" r="58"></circle>
+      <circle class="pulse-ring" cx="80" cy="80" r="58"></circle>
+      <g id="bars"></g>
+    </svg>
+  </div>
+
+  <div class="wake-label">say <span>"hello bro"</span> to activate</div>
+
+  <div class="transcript" id="transcript">
+    <div class="line sys"><span class="tag">·</span><span class="txt">waiting for wake word</span></div>
+  </div>
+
+  <div class="controls">
+    <div class="pill" id="btnListen">listening</div>
+    <div class="pill" id="btnSpeak">speaking</div>
+    <div class="pill" id="btnIdle">idle</div>
+  </div>
+
+  <div class="hint">demo controls above simulate state — wire to the python backend over websocket to drive this live</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
