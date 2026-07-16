@@ -81,7 +81,7 @@ python main.py
 
 ![Bro AI Dashboard](screenshot/dashboard1.png)
 ![Bro AI Dashboard](screenshot/dashboard2.png)
-![Bro AI Dashboard](screenshot/dashboard3.png)
+![Bro AI Dashboard](screenshot/dashboard.png)
 
 ## License
 
